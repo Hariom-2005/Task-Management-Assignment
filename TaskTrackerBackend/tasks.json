@@ -1,0 +1,30 @@
+[
+  {
+    "id": "H3VUO-ezHrs78bLrxXhHW",
+    "task": "Learn Node.js with deep details",
+    "completed": false,
+    "createdAt": "9/21/2025, 4:40:34 PM",
+    "editable": true
+  },
+  {
+    "id": "u55xaJzxkVfyJvunMnRC9",
+    "task": "Learn React.js",
+    "completed": false,
+    "createdAt": "9/21/2025, 4:40:44 PM",
+    "editable": true
+  },
+  {
+    "id": "J8aB2esN4mqIt59hMpoIU",
+    "task": "Do some house work",
+    "completed": true,
+    "createdAt": "9/21/2025, 4:40:55 PM",
+    "editable": false
+  },
+  {
+    "id": "DSZKbsLY0xGyEVt1xXTl_",
+    "task": "Enhance your skills By practicing more",
+    "completed": false,
+    "createdAt": "9/21/2025, 4:41:23 PM",
+    "editable": true
+  }
+]

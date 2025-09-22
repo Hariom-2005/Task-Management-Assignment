@@ -1,0 +1,130 @@
+/* Reset */
+body {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden; /* prevent unwanted horizontal scroll */
+}
+
+#tasksPageContainer {
+    width: 100%;   /* changed from 100vw to avoid horizontal scroll */
+    display: flex;
+    flex-direction: column;
+}
+
+#taskList {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1%;
+    margin-top: 2%;
+}
+
+.taskHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.info {
+    margin: 0%;
+    font-size: 0.9em;
+    color: #666;
+    font-family: 'Arial', sans-serif;
+}
+
+.taskCard {
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    padding: 1%;
+    width: 90%;
+    margin-bottom: 2%;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    background-color: #83e2c3b4;
+}
+
+.taskActions {
+    display: flex;
+    justify-content: space-between;
+}
+
+#taskText {
+    flex: 1;
+    font-size: 1.2em;
+    margin-right: 1%;
+    word-break: break-word;
+    color: #333;
+    font-family: 'Arial', sans-serif;
+    font-weight: 500;
+}
+
+#statusbtn, #editbtn, #deletebtn {
+    padding: 0.5% 1%;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#statusbtn {
+    background-color: #007bff;
+    color: white;
+}
+#statusbtn:hover {
+    background-color: #0056b3;
+}
+
+#editbtn {
+    background-color: #28a745;
+    color: white;
+    margin: 0 1%;
+}
+#editbtn:disabled {
+    background-color: #6c757d;
+    cursor: not-allowed;
+}
+#editbtn:hover:enabled {
+    background-color: #1e7e34;
+}
+
+#deletebtn {
+    background-color: #dc3545;
+    color: white;
+}
+#deletebtn:hover {
+    background-color: #c82333;
+}
+
+/* Large screens */
+@media (min-width: 1200px) {
+    #tasksPageContainer {
+        flex-direction: row;
+        width: 100%;  /* keep 100%, not 100vw */
+    }
+    #taskList {
+        width: 60%;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-end;
+    }
+    #taskText {
+        font-size: 1.5em;
+    }
+    #statusbtn, #editbtn, #deletebtn {
+        font-size: 1em;
+        padding: 0.7% 1.5%;
+    }
+}
+
+/* Small screens */
+@media screen and (max-width: 600px) {
+    #taskList {
+        width: 100%;
+    }
+    #taskText {
+        font-size: 1em;
+    }
+    #statusbtn, #editbtn, #deletebtn {
+        font-size: 0.9em;
+        padding: 0.4% 0.8%;
+    }
+}
